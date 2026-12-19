@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="سفر رشد، عبادت و رفاقت؛ تجربه‌ای تازه از اعتکاف">
+  <title>اعتکاف | سفر رشد تو</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="ناوبری اصلی">
+      <a class="brand" href="#" aria-label="صفحه خانه">
+        <span class="brand-mark">✦</span>
+        <span><strong id="brand-name">اعتکاف</strong><small>سفر رشد تو</small></span>
+      </a>
+      <div class="side-label">منوی اصلی</div>
+      <nav class="side-nav">
+        <button class="nav-link active" data-view="home"><span>⌂</span> خانه</button>
+        <button class="nav-link" data-view="missions"><span>✧</span> مأموریت‌ها <i class="nav-count">۳</i></button>
+        <button class="nav-link" data-view="games"><span>◈</span> بازی‌ها</button>
+        <button class="nav-link" data-view="leaderboard"><span>♜</span> رتبه‌بندی</button>
+        <button class="nav-link" data-view="worship"><span>۞</span> عبادت</button>
+      </nav>
+      <div class="side-label side-label-spaced">همراه تو</div>
+      <nav class="side-nav">
+        <button class="nav-link" data-view="profile"><span>◎</span> پروفایل من</button>
+        <button class="nav-link" data-view="community"><span>⌘</span> گروه من <span class="online-dot"></span></button>
+        <button class="nav-link" data-view="achievements"><span>♧</span> نشان‌ها</button>
+      </nav>
+      <div class="side-bottom">
+        <div class="streak-card">
+          <div class="streak-icon">☀</div>
+          <div><strong>۷ روز همراهی</strong><small>همین‌طور ادامه بده!</small></div>
+          <span class="streak-arrow">↗</span>
+        </div>
+        <button class="nav-link settings-link" data-view="settings"><span>⚙</span> تنظیمات</button>
+        <div class="profile-mini">
+          <div class="avatar avatar-small">س</div>
+          <div class="profile-mini-info"><strong id="mini-name">سارا محمدی</strong><small>@sara_m</small></div>
+          <button class="icon-button" aria-label="گزینه‌های حساب" data-view="profile">···</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menu-toggle" aria-label="بازکردن منو">☰</button>
+        <div class="breadcrumbs"><span>فضای اعتکاف</span><b>/</b><strong id="page-title">خانه</strong></div>
+        <div class="topbar-actions">
+        <button class="demo-login" id="demo-login" hidden>ورود آزمایشی</button>
+          <div class="live-pill"><span></span> اعتکاف در جریانه</div>
+          <button class="icon-button notification-button" aria-label="اعلان‌ها">♧<i></i></button>
+          <div class="topbar-avatar avatar">س</div>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="view active" id="view-home">
+          <div class="welcome-row">
+            <div><div class="eyebrow"><span class="sun-icon">✳</span> <span id="today-label"></span></div>
+              <h1>سلام سارا <span class="wave">✦</span></h1>
+              <p class="muted">امروز هم فرصت تازه‌ایه برای نزدیک‌تر شدن به خودت.</p>
+            </div>
+            <button class="search-button" id="search-open"><span>⌕</span> جستجو در اعتکاف <kbd>⌘ K</kbd></button>
+          </div>
+
+          <section class="hero-card">
+            <div class="hero-glow"></div><div class="hero-grid"></div>
+            <div class="hero-content">
+              <div class="hero-tag"><span></span> سفر تو، از همین لحظه</div>
+              <h2>هر روز، یک قدم<br>بهتر از دیروز.</h2>
+              <p>با عبادت، یادگیری و رفاقت، مسیر رشد خودت رو بساز.</p>
+              <button class="primary-button" data-navigate="missions">دیدن مأموریت‌های امروز <span>←</span></button>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="moon">☾</div><div class="hero-star star-one">✦</div><div class="hero-star star-two">✧</div>
+              <div class="hero-platform"></div>
+              <div class="hero-caption"><span class="caption-dot"></span> مسیر رشد تو <b>سطح ۰۸</b></div>
+            </div>
+            <div class="hero-index">۰۱ <span>/</span> ۰۳</div>
+          </section>
+
+          <section class="stats-grid" aria-label="آمار من">
+            <article class="stat-card stat-points"><div class="stat-top"><span>امتیازهای من</span><span class="stat-symbol">✧</span></div><strong id="stat-points">۲٬۴۸۰</strong><small><span class="positive">↑ ۱۸۰</span> نسبت به دیروز</small><div class="stat-spark spark-green"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+            <article class="stat-card"><div class="stat-top"><span>توکن‌های من</span><span class="stat-symbol token-symbol">◈</span></div><strong id="stat-tokens">۳۲۰</strong><small>برای خریدهای تو در فروشگاه</small><div class="stat-spark spark-yellow"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+            <article class="stat-card"><div class="stat-top"><span>جایگاه من</span><span class="stat-symbol rank-symbol">♜</span></div><strong id="stat-rank">#۰۱</strong><small>در رتبه‌بندی فردی</small><div class="stat-spark spark-purple"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+            <article class="stat-card"><div class="stat-top"><span>روزهای پیوسته</span><span class="stat-symbol streak-symbol">☀</span></div><strong>۰۷ <em>روز</em></strong><small>یک هفته‌ست که می‌درخشی!</small><div class="stat-spark spark-orange"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          </section>
+
+          <div class="content-columns">
+            <section class="panel missions-panel">
+              <div class="section-heading"><div><div class="eyebrow">امروز برای تو</div><h2>مأموریت‌های روزانه <span class="heading-dot"></span></h2></div><button class="text-button" data-navigate="missions">همه مأموریت‌ها <span>←</span></button></div>
+              <div class="mission-list" id="home-missions"></div>
+            </section>
+            <aside class="panel leaderboard-panel">
+              <div class="section-heading"><div><div class="eyebrow">با هم رشد می‌کنیم</div><h2>رتبه‌بندی <span class="heading-dot purple-dot"></span></h2></div><button class="icon-button more-button" data-navigate="leaderboard" aria-label="نمایش کامل">···</button></div>
+              <div class="leaderboard-tabs"><button class="leader-tab active" data-rank="students">فردی</button><button class="leader-tab" data-rank="groups">گروهی</button></div>
+              <div class="rank-list" id="home-rank-list"></div>
+              <button class="full-ranks" data-navigate="leaderboard">مشاهده جدول کامل <span>←</span></button>
+            </aside>
+          </div>
+
+          <section class="bottom-grid">
+            <article class="panel progress-panel">
+              <div class="section-heading"><div><div class="eyebrow">ادامه مسیر</div><h2>سطح بعدی <span class="heading-dot"></span></h2></div><span class="level-pill">سطح ۰۸</span></div>
+              <div class="level-row"><div class="level-medal">✳</div><div class="level-info"><strong>به سوی روشنایی</strong><small>۲٬۴۸۰ از ۳٬۰۰۰ امتیاز</small></div><span class="level-percent">۸۳٪</span></div>
+              <div class="progress-track"><span style="width: 83%"></span></div>
+              <div class="progress-footer"><span>۵۲۰ امتیاز تا سطح بعدی</span><span>سطح ۰۹ <b>✦</b></span></div>
+            </article>
+            <article class="panel notice-panel">
+              <div class="section-heading"><div><div class="eyebrow">از جمع ما</div><h2>خبرهای تازه</h2></div><button class="text-button" data-navigate="notices">همه خبرها <span>←</span></button></div>
+              <div id="notice-list" class="notice-list"></div>
+            </article>
+          </section>
+          <footer class="footer-note"><span>✦</span> با دل آرام، قدم‌های روشن بردار. <span>✦</span></footer>
+        </section>
+
+        <section class="view" id="view-missions"><div class="page-heading"><div class="eyebrow">قدم‌های کوچک، تغییرهای بزرگ</div><h1>مأموریت‌های تو <span class="heading-dot"></span></h1><p class="muted">هر مأموریت، فرصتی تازه برای رشد و ساختن حال خوبه.</p></div><div class="mission-grid" id="all-missions"></div></section>
+        <section class="view" id="view-games"><div class="page-heading"><div class="eyebrow">بازی کن، یاد بگیر، بدرخش</div><h1>بازی‌ها <span class="heading-dot purple-dot"></span></h1><p class="muted">با دوستانت همراه شو و مهارت‌های تازه کشف کن.</p></div><div class="game-grid">
+          <article class="game-card game-law"><div class="game-art">۞</div><span class="game-label">دانش و دانایی</span><h2>چالش احکام</h2><p>دانشت رو بسنج و با دوستانت رقابت کن.</p><button class="secondary-button" data-toast="به‌زودی در دسترس قرار می‌گیرد">ورود به بازی <span>←</span></button></article>
+          <article class="game-card game-spy"><div class="game-art">◉</div><span class="game-label">بازی گروهی</span><h2>بازی جاسوس</h2><p>هوش و دقتت رو در یک بازی گروهی محک بزن.</p><button class="secondary-button" data-toast="به‌زودی در دسترس قرار می‌گیرد">ساخت اتاق <span>←</span></button></article>
+          <article class="game-card game-puzzle"><div class="game-art">⌘</div><span class="game-label">بازی فکری</span><h2>ذهن‌آزما</h2><p>با معماهای کوتاه، ذهن خودت رو تازه کن.</p><button class="secondary-button" data-toast="به‌زودی در دسترس قرار می‌گیرد">شروع بازی <span>←</span></button></article>
+        </div><div class="coming-note"><span>✧</span><div><strong>بازی‌های بیشتر در راه‌اند</strong><p>اتاق‌های چندنفره و رقابت‌های زنده به‌زودی اضافه می‌شوند.</p></div></div></section>
+        <section class="view" id="view-leaderboard"><div class="page-heading"><div class="eyebrow">رشد تو، الهام همه</div><h1>جدول رتبه‌بندی <span class="heading-dot purple-dot"></span></h1><p class="muted">پیشرفت فردی و گروهی رو در کنار هم ببین.</p></div><div class="panel full-leader-panel"><div class="leaderboard-tabs large-tabs"><button class="leader-tab active" data-rank="students">رتبه‌بندی فردی</button><button class="leader-tab" data-rank="groups">رتبه‌بندی گروهی</button></div><div id="full-rank-list" class="rank-list full-rank-list"></div></div></section>
+        <section class="view" id="view-worship"><div class="page-heading"><div class="eyebrow">لحظه‌ای برای آرامش</div><h1>عبادت و آرامش <span class="heading-dot"></span></h1><p class="muted">کمی مکث کن؛ اینجا برای دل آرام توست.</p></div><div class="worship-feature"><div class="worship-symbol">۞</div><div><span class="game-label">ذکر امروز</span><h2>اللَّهُمَّ صَلِّ عَلَی مُحَمَّدٍ وَآلِ مُحَمَّدٍ</h2><p>با هر صلوات، لحظه‌ای آرامش به امروزت هدیه کن.</p></div><div class="counter"><strong id="salavat-count">۳۵</strong><span>از ۱۰۰</span></div></div><button class="primary-button worship-button" id="salavat-add">یک صلوات شمردم <span>＋</span></button><div class="resource-grid"><article class="resource-card"><span>۞</span><h3>قرآن کریم</h3><p>آیه‌ای برای امروز</p><button data-toast="محتوای معتبر به‌زودی افزوده می‌شود">مشاهده <b>←</b></button></article><article class="resource-card"><span>☾</span><h3>ادعیه و اذکار</h3><p>آرامش در یاد خدا</p><button data-toast="محتوای معتبر به‌زودی افزوده می‌شود">مشاهده <b>←</b></button></article><article class="resource-card"><span>✧</span><h3>احکام اعتکاف</h3><p>پاسخ پرسش‌های تو</p><button data-toast="محتوای معتبر به‌زودی افزوده می‌شود">مشاهده <b>←</b></button></article></div></section>
+        <section class="view" id="view-profile"><div class="page-heading"><div class="eyebrow">این مسیر، داستان توست</div><h1>پروفایل من <span class="heading-dot"></span></h1></div><div class="profile-banner panel"><div class="profile-avatar avatar">س</div><div><h2 id="profile-name">سارا محمدی</h2><p>@sara_m · گروه نور</p></div><span class="level-pill">سطح ۰۸</span></div><div class="stats-grid profile-stats"><article class="stat-card"><div class="stat-top">امتیاز کل</div><strong id="profile-points">۲٬۴۸۰</strong></article><article class="stat-card"><div class="stat-top">توکن</div><strong id="profile-tokens">۳۲۰</strong></article><article class="stat-card"><div class="stat-top">رتبه</div><strong id="profile-rank">#۰۱</strong></article></div></section>
+        <section class="view" id="view-community"><div class="page-heading"><div class="eyebrow">کنار هم قوی‌تریم</div><h1>گروه نور <span class="online-dot"></span></h1><p class="muted">مربی: خانم موسوی · ۱۲ عضو</p></div><div class="panel coming-note"><span>⌘</span><div><strong>فضای گفت‌وگو در حال آماده‌سازی است</strong><p>گفت‌وگوی امن گروهی به‌زودی با دسترسی‌های مخصوص هر گروه فعال می‌شود.</p></div></div></section>
+        <section class="view" id="view-achievements"><div class="page-heading"><div class="eyebrow">هر تلاش، شایسته‌ی دیده‌شدن است</div><h1>نشان‌های من <span class="heading-dot"></span></h1></div><div class="achievement-grid"><article class="achievement-card"><span>☀</span><strong>هفت روز همراه</strong><small>۷ روز پیوسته فعال بودی</small></article><article class="achievement-card"><span>۞</span><strong>دوست قرآن</strong><small>۱۰ روز تلاوت</small></article><article class="achievement-card locked"><span>✧</span><strong>چراغ راه</strong><small>در مسیر دریافت</small></article></div></section>
+        <section class="view" id="view-notices"><div class="page-heading"><div class="eyebrow">همیشه باخبر باش</div><h1>خبرها و اطلاعیه‌ها</h1></div><div class="notice-feed" id="all-notices"></div></section>
+        <section class="view" id="view-settings"><div class="page-heading"><div class="eyebrow">محیط خودت را بساز</div><h1>تنظیمات</h1></div><div class="panel settings-card"><strong>نمایش اعلان‌ها</strong><span>به‌زودی می‌توانی تنظیمات اعلان را مدیریت کنی.</span></div></section>
+      </div>
+      <nav class="mobile-nav" aria-label="ناوبری موبایل"><button data-view="leaderboard"><span>♜</span>رتبه</button><button data-view="missions"><span>✧</span>مأموریت</button><button class="mobile-home active" data-view="home"><span>⌂</span>خانه</button><button data-view="games"><span>◈</span>بازی</button><button data-view="worship"><span>۞</span>عبادت</button></nav>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true"><div class="search-modal"><div class="modal-search"><span>⌕</span><input id="search-input" placeholder="جستجو در بخش‌های اعتکاف..." aria-label="جستجو"><kbd>ESC</kbd></div><div class="search-hint">برای رفتن به بخش موردنظر، نام آن را جستجو کن.</div><div id="search-results"></div></div></div>
+</body>
+</html>
